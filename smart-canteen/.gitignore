@@ -1,0 +1,7 @@
+target/
+*.class
+smart_canteen.db
+smart_canteen.db-shm
+smart_canteen.db-wal
+.idea/
+*.iml
